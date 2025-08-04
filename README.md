@@ -44,7 +44,7 @@ Follow these steps to get the project running on your local machine.
 
 ### 2. Clone the Repository
 ```bash
-git clone [https://github.com/Amsa-varthan/fastapi-postgres-project.git]
+git clone (https://github.com/Sushil7090)]
 cd fastapi-postgres-project
 
 3. Create and Activate Virtual Environment
